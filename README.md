@@ -111,7 +111,4 @@ The portal allows users to input invoice details and get immediate predictions f
 
 ---
 
-## 👤 Author & Contact
-**Project Dev**: Ashu
-**Platform**: Windows
-**Tech Stack**: Python, Scikit-Learn, Streamlit, SQLite
+
