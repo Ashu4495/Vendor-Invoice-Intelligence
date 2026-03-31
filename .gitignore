@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Environment
+.venv/
+env/
+venv/
+ENV/
+
